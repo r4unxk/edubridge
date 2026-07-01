@@ -1,0 +1,19 @@
+{
+  "name": "edubridge-portal",
+  "version": "1.0.0",
+  "description": "EduBridge - Modern Educational Resource Portal",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -o"
+  },
+  "keywords": [
+    "education",
+    "portal",
+    "free-resources",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "EduBridge Team",
+  "license": "MIT"
+}

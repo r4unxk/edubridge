@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduBridge - Free and legal educational resource portal for students. Access free books, study notes, previous-year papers, and video lectures.">
+    <title>EduBridge | Free Educational Resource Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= Loading Screen ================= -->
+    <div id="loading-overlay">
+        <div class="spinner"></div>
+        <div class="loading-text">EDUBRIDGE</div>
+    </div>
+
+    <!-- ================= Navigation Header ================= -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                EduBridge<span class="logo-dot"></span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#books" class="nav-link">Books</a></li>
+                    <li><a href="#notes" class="nav-link">Notes</a></li>
+                    <li><a href="#papers" class="nav-link">Previous Papers</a></li>
+                    <li><a href="#videos" class="nav-link">Video Resources</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <!-- Moon Icon (Dark Mode Trigger) -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    <!-- Sun Icon (Light Mode Trigger) -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                </button>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= Hero Section ================= -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <div class="hero-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                    100% Free & Legal Resources
+                </div>
+                <h1 class="hero-title">Free Learning Resources for Every Student</h1>
+                <p class="hero-subtitle">Discover textbooks, curriculum notes, previous-year papers, and trusted learning resources—all curated and organized in one place, legally.</p>
+                <div class="hero-ctas">
+                    <a href="#books" class="btn btn-primary">Explore Resources</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="hero-bg-glow"></div>
+                <div class="hero-image-wrapper">
+                    <img src="assets/hero-illustration.png" alt="Educational Technology Illustration" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Statistics Section ================= -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card glass-card reveal">
+                    <div class="stat-num text-gradient" data-target="500">0</div>
+                    <div class="stat-label">Resources Indexed</div>
+                </div>
+                <div class="stat-card glass-card reveal reveal-delay-1">
+                    <div class="stat-num text-gradient" data-target="100">0</div>
+                    <div class="stat-label">Free Textbooks</div>
+                </div>
+                <div class="stat-card glass-card reveal reveal-delay-2">
+                    <div class="stat-num text-gradient" data-target="50">0</div>
+                    <div class="stat-label">Curriculum Notes</div>
+                </div>
+                <div class="stat-card glass-card reveal reveal-delay-3">
+                    <div class="stat-num text-gradient" data-target="1000">0</div>
+                    <div class="stat-label">Students Helped</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Search & Categories Section ================= -->
+    <section id="search-section" class="bg-secondary">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Search Hub</span>
+                <h2 class="section-title">Find What You Need Instantly</h2>
+                <p class="section-subtitle">Search across all subjects, titles, publishers, or resource authors in our legal directory.</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-wrapper reveal">
+                <div class="search-box-container">
+                    <svg class="search-icon-svg" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    <input type="text" id="live-search" class="search-input" placeholder="Search by book title, subject, chapter, year, or author...">
+                </div>
+            </div>
+
+            <!-- Category Cards Grid -->
+            <div class="category-grid reveal">
+                <!-- Math -->
+                <div class="category-card glass-card" data-category="Mathematics">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+                    </div>
+                    <h3>Mathematics</h3>
+                    <p>Algebra, Calculus, Geometry, and NCERT Textbooks.</p>
+                </div>
+                <!-- Physics -->
+                <div class="category-card glass-card" data-category="Physics">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><path d="M12 9v6M9 12h6"/></svg>
+                    </div>
+                    <h3>Physics</h3>
+                    <p>Mechanics, Optics, Thermodynamics, & Labs.</p>
+                </div>
+                <!-- Chemistry -->
+                <div class="category-card glass-card" data-category="Chemistry">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.513a4 4 0 0 0 .825 2.425l4.35 5.597A2 2 0 0 1 13.65 21H10.35a2 2 0 0 1-1.525-3.295l4.35-5.597A4 4 0 0 0 14 9.513V2Z"/></svg>
+                    </div>
+                    <h3>Chemistry</h3>
+                    <p>Organic, Inorganic, Physical, & Formulas.</p>
+                </div>
+                <!-- Biology -->
+                <div class="category-card glass-card" data-category="Biology">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2.5 3.19-2.5 5.5h20c0-2.31-1-4.24-2.5-5.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2Z"/></svg>
+                    </div>
+                    <h3>Biology</h3>
+                    <p>Human Anatomy, Plant Physiology, and Ecology.</p>
+                </div>
+                <!-- Computer Science -->
+                <div class="category-card glass-card" data-category="Computer Science">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                    </div>
+                    <h3>Computer Science</h3>
+                    <p>Python Programming, Web Dev, and SQL Databases.</p>
+                </div>
+                <!-- English -->
+                <div class="category-card glass-card" data-category="English">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10M6 10h10"/></svg>
+                    </div>
+                    <h3>English</h3>
+                    <p>Grammar Essentials, Literature, and Writing Guides.</p>
+                </div>
+                <!-- General Knowledge -->
+                <div class="category-card glass-card" data-category="General Knowledge">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg>
+                    </div>
+                    <h3>General Knowledge</h3>
+                    <p>Current Affairs, Geography, History, & General Science.</p>
+                </div>
+                <!-- Favorites Selector (Shortcut) -->
+                <div class="category-card glass-card" id="fav-shortcut-card">
+                    <div class="category-icon" style="color: var(--accent); background: rgba(244,63,94,0.08);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </div>
+                    <h3>My Favorites</h3>
+                    <p>Quick access to your saved educational material.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Books Section ================= -->
+    <section id="books">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Library</span>
+                <h2 class="section-title">Free Textbooks & Reference Books</h2>
+                <p class="section-subtitle">Legally accessible public domain and open-license core academic textbooks.</p>
+            </div>
+
+            <!-- Local Filter Controls for Resources -->
+            <div class="filter-container reveal">
+                <button class="filter-btn active" data-filter="all">All Books</button>
+                <button class="filter-btn" data-filter="Mathematics">Mathematics</button>
+                <button class="filter-btn" data-filter="Physics">Physics</button>
+                <button class="filter-btn" data-filter="Chemistry">Chemistry</button>
+                <button class="filter-btn" data-filter="Computer Science">Computer Science</button>
+                <button class="filter-btn" data-filter="General Knowledge">General Knowledge</button>
+                <button class="filter-btn" id="filter-fav-btn">❤️ Saved Resources</button>
+            </div>
+
+            <!-- Resource Cards Grid -->
+            <div class="resources-grid" id="books-grid">
+                <!-- Book Card 1 -->
+                <div class="resource-card glass-card reveal search-card" data-subject="Mathematics" data-title="NCERT Class 12 Mathematics" data-author="NCERT" data-id="book-1">
+                    <div class="resource-image-container">
+                        <span class="resource-badge badge-pdf">Free PDF</span>
+                        <button class="fav-btn" aria-label="Add to favorites">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        </button>
+                        <img src="assets/book-math.png" alt="NCERT Math Cover" class="resource-cover">
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span>Mathematics</span>
+                            <span>Class 12</span>
+                        </div>
+                        <h3 class="resource-title">NCERT Class 12 Mathematics (Part I & II)</h3>
+                        <p class="resource-author">By NCERT Council</p>
+                        <p class="resource-desc">Complete officially free NCERT textbook for Senior Secondary Mathematics. Excellent for Board Exam preparations and foundation learning.</p>
+                        <div class="resource-actions">
+                            <span class="publisher-info">NCERT Official</span>
+                            <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Open Resource</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book Card 2 -->
+                <div class="resource-card glass-card reveal reveal-delay-1 search-card" data-subject="Physics" data-title="NCERT Class 12 Physics" data-author="NCERT" data-id="book-2">
+                    <div class="resource-image-container">
+                        <span class="resource-badge badge-pdf">Free PDF</span>
+                        <button class="fav-btn" aria-label="Add to favorites">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        </button>
+                        <img src="assets/book-physics.png" alt="NCERT Physics Cover" class="resource-cover">
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span>Physics</span>
+                            <span>Class 12</span>
+                        </div>
+                        <h3 class="resource-title">NCERT Class 12 Physics (Part I & II)</h3>
+                        <p class="resource-author">By NCERT Council</p>
+                        <p class="resource-desc">The standard prescribed textbook for high school physics. Covers electrostatics, current electricity, magnetism, optics, and modern physics.</p>
+                        <div class="resource-actions">
+                            <span class="publisher-info">NCERT Official</span>
+                            <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Open Resource</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book Card 3 -->
+                <div class="resource-card glass-card reveal reveal-delay-2 search-card" data-subject="Chemistry" data-title="NCERT Class 12 Chemistry" data-author="NCERT" data-id="book-3">
+                    <div class="resource-image-container">
+                        <span class="resource-badge badge-pdf">Free PDF</span>
+                        <button class="fav-btn" aria-label="Add to favorites">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        </button>
+                        <img src="assets/book-chemistry.png" alt="NCERT Chemistry Cover" class="resource-cover">
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span>Chemistry</span>
+                            <span>Class 12</span>
+                        </div>
+                        <h3 class="resource-title">NCERT Class 12 Chemistry (Part I & II)</h3>
+                        <p class="resource-author">By NCERT Council</p>
+                        <p class="resource-desc">Official government Chemistry book. Provides detailed explanations of physical chemistry, organic reactions, inorganic compounds, and metallurgy.</p>
+                        <div class="resource-actions">
+                            <span class="publisher-info">NCERT Official</span>
+                            <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Open Resource</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book Card 4 -->
+                <div class="resource-card glass-card reveal search-card" data-subject="Computer Science" data-title="Think Python" data-author="Allen B. Downey" data-id="book-4">
+                    <div class="resource-image-container">
+                        <span class="resource-badge badge-online">Read Online</span>
+                        <button class="fav-btn" aria-label="Add to favorites">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        </button>
+                        <img src="assets/book-cs.png" alt="Think Python Cover" class="resource-cover">
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span>Computer Science</span>
+                            <span>Programming</span>
+                        </div>
+                        <h3 class="resource-title">Think Python 2e: How to Think Like a Computer Scientist</h3>
+                        <p class="resource-author">By Allen B. Downey</p>
+                        <p class="resource-desc">An outstanding introduction to Python programming for beginners. Starts with very basic concepts and gradually builds up to object-oriented structures.</p>
+                        <div class="resource-actions">
+                            <span class="publisher-info">O'Reilly / Green Tea Press</span>
+                            <a href="https://greenteapress.com/wp/think-python-2e/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Open Resource</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book Card 5 -->
+                <div class="resource-card glass-card reveal reveal-delay-1 search-card" data-subject="Mathematics" data-title="Calculus Volume 1" data-author="Gilbert Strang" data-id="book-5">
+                    <div class="resource-image-container">
+                        <span class="resource-badge badge-online">Read Online</span>
+                        <button class="fav-btn" aria-label="Add to favorites">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        </button>
+                        <img src="assets/book-math.png" alt="OpenStax Calculus Cover" class="resource-cover" style="filter: hue-rotate(90deg);">
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span>Mathematics</span>
+                            <span>College Level</span>
+                        </div>
+                        <h3 class="resource-title">Calculus (OpenStax Peer-Reviewed)</h3>
+                        <p class="resource-author">By Gilbert Strang & Edwin Herman</p>
+                        <p class="resource-desc">Premium high-quality open-source textbook covering single-variable calculus, limits, derivatives, integration, and applications.</p>
+                        <div class="resource-actions">
+                            <span class="publisher-info">OpenStax Publishing</span>
+                            <a href="https://openstax.org/details/books/calculus-volume-1" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Open Resource</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book Card 6 -->
+                <div class="resource-card glass-card reveal reveal-delay-2 search-card" data-subject="General Knowledge" data-title="India Year Book" data-author="Govt Publications" data-id="book-6">
+                    <div class="resource-image-container">
+                        <span class="resource-badge badge-online">Read Online</span>
+                        <button class="fav-btn" aria-label="Add to favorites">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        </button>
+                        <img src="assets/book-chemistry.png" alt="India Reference Cover" class="resource-cover" style="filter: hue-rotate(240deg);">
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span>GK & History</span>
+                            <span>General Study</span>
+                        </div>
+                        <h3 class="resource-title">India Year Book Reference Guide</h3>
+                        <p class="resource-author">Publications Division, Govt. of India</p>
+                        <p class="resource-desc">A comprehensive digest of country-wide data, planning schemas, policy briefs, and general knowledge regarding administrative departments.</p>
+                        <div class="resource-actions">
+                            <span class="publisher-info">Govt Press Portal</span>
+                            <a href="https://www.publicationsdivision.nic.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Open Resource</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Notes Section ================= -->
+    <section id="notes" class="bg-secondary">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Summaries</span>
+                <h2 class="section-title">Topic Wise Revision Notes</h2>
+                <p class="section-subtitle">Concise study notes to help students grasp complex chapters quickly before examinations.</p>
+            </div>
+
+            <div class="tabbed-resources-grid">
+                <!-- Note 1 -->
+                <div class="note-card glass-card reveal search-card" data-subject="Mathematics" data-title="Calculus & Limits Notes" data-author="EduBridge Educators" data-id="note-1">
+                    <div class="note-details">
+                        <div class="note-subject">Mathematics</div>
+                        <h3 class="note-title">Calculus & Limits Revision Sheet</h3>
+                        <p class="note-chapter">Chapter 5: Continuity, differentiability, and limits. Formulas, theorems, and visual breakdown.</p>
+                    </div>
+                    <div class="resource-actions" style="border:none; padding-top:0;">
+                        <span class="publisher-info">Class 12 Boards</span>
+                        <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.9rem; font-size: 0.8rem;">Open Notes</a>
+                    </div>
+                </div>
+
+                <!-- Note 2 -->
+                <div class="note-card glass-card reveal reveal-delay-1 search-card" data-subject="Physics" data-title="Electrostatic Potential Notes" data-author="EduBridge Physics Team" data-id="note-2">
+                    <div class="note-details">
+                        <div class="note-subject">Physics</div>
+                        <h3 class="note-title">Electrostatic Potential & Capacitance</h3>
+                        <p class="note-chapter">Chapter 2: Potentials, electric fields, derivation of capacitor energy storage equations.</p>
+                    </div>
+                    <div class="resource-actions" style="border:none; padding-top:0;">
+                        <span class="publisher-info">Class 12 CBSE</span>
+                        <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.9rem; font-size: 0.8rem;">Open Notes</a>
+                    </div>
+                </div>
+
+                <!-- Note 3 -->
+                <div class="note-card glass-card reveal reveal-delay-2 search-card" data-subject="Chemistry" data-title="Organic Chemistry Compounds" data-author="EduBridge Chemistry Team" data-id="note-3">
+                    <div class="note-details">
+                        <div class="note-subject">Chemistry</div>
+                        <h3 class="note-title">Organic Chemistry Key Mechanisms</h3>
+                        <p class="note-chapter">Chapter 10-12: Named chemical reactions (Aldol condensation, Wurtz reaction, etc.) and catalyst details.</p>
+                    </div>
+                    <div class="resource-actions" style="border:none; padding-top:0;">
+                        <span class="publisher-info">Class 12 CBSE</span>
+                        <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.9rem; font-size: 0.8rem;">Open Notes</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Previous Papers Section ================= -->
+    <section id="papers">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Mock Practice</span>
+                <h2 class="section-title">Previous-Year Question Papers</h2>
+                <p class="section-subtitle">Prepare for final board exams by testing yourself with official papers from past years.</p>
+            </div>
+
+            <div class="tabbed-resources-grid">
+                <!-- Paper 1 -->
+                <div class="paper-card glass-card reveal search-card" data-subject="Mathematics" data-title="Class 12 Mathematics Board Paper 2023" data-author="CBSE Official" data-id="paper-1">
+                    <div class="paper-details">
+                        <div class="paper-meta">
+                            <span>Mathematics</span>
+                            <span>2023</span>
+                        </div>
+                        <h3 class="paper-title">Class 12 Board Exam Mathematics</h3>
+                        <p class="paper-class">Official Central Board Examination Paper with full solution manual linked in portal.</p>
+                    </div>
+                    <div class="resource-actions" style="border:none; padding-top:0;">
+                        <span class="publisher-info">Class 12 / CBSE</span>
+                        <a href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.9rem; font-size: 0.8rem;">Open Paper</a>
+                    </div>
+                </div>
+
+                <!-- Paper 2 -->
+                <div class="paper-card glass-card reveal reveal-delay-1 search-card" data-subject="Physics" data-title="Class 12 Physics Board Paper 2023" data-author="CBSE Official" data-id="paper-2">
+                    <div class="paper-details">
+                        <div class="paper-meta">
+                            <span>Physics</span>
+                            <span>2023</span>
+                        </div>
+                        <h3 class="paper-title">Class 12 Board Exam Physics</h3>
+                        <p class="paper-class">Official Physics Board Question Paper. Includes conceptual derivations and numerical problems.</p>
+                    </div>
+                    <div class="resource-actions" style="border:none; padding-top:0;">
+                        <span class="publisher-info">Class 12 / CBSE</span>
+                        <a href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.9rem; font-size: 0.8rem;">Open Paper</a>
+                    </div>
+                </div>
+
+                <!-- Paper 3 -->
+                <div class="paper-card glass-card reveal reveal-delay-2 search-card" data-subject="Chemistry" data-title="Class 12 Chemistry Board Paper 2022" data-author="CBSE Official" data-id="paper-3">
+                    <div class="paper-details">
+                        <div class="paper-meta">
+                            <span>Chemistry</span>
+                            <span>2022</span>
+                        </div>
+                        <h3 class="paper-title">Class 12 Board Exam Chemistry</h3>
+                        <p class="paper-class">Official Chemistry Board Question Paper. Covers inorganic nomenclature and organic sequences.</p>
+                    </div>
+                    <div class="resource-actions" style="border:none; padding-top:0;">
+                        <span class="publisher-info">Class 12 / CBSE</span>
+                        <a href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.9rem; font-size: 0.8rem;">Open Paper</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Video Resources Section ================= -->
+    <section id="videos" class="bg-secondary">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Video Lectures</span>
+                <h2 class="section-title">Video-Based Learning</h2>
+                <p class="section-subtitle">Watch high-quality, free lectures from trusted educational channels and Government portals (NPTEL, SWAYAM).</p>
+            </div>
+
+            <div class="video-grid">
+                <!-- Video 1 -->
+                <div class="video-card glass-card reveal search-card" data-subject="Mathematics" data-title="Mastering Calculus Conceptually" data-author="NPTEL" data-id="video-1">
+                    <div class="video-thumbnail-container">
+                        <span class="resource-badge badge-video">Video Lecture</span>
+                        <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" class="play-overlay" aria-label="Watch Video">
+                            <div class="play-btn-circle">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                            </div>
+                        </a>
+                        <img src="assets/thumb-math.png" alt="Math Calculus Video Thumbnail" class="video-thumb">
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Differential & Integral Calculus Essentials</h3>
+                        <p class="video-channel">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            Swayam / NPTEL Portal
+                        </p>
+                        <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:auto; font-size: 0.85rem; padding: 0.5rem 1.25rem;">Watch on Portal</a>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card glass-card reveal reveal-delay-1 search-card" data-subject="Physics" data-title="Physics Concepts Mechanics Lectures" data-author="NPTEL" data-id="video-2">
+                    <div class="video-thumbnail-container">
+                        <span class="resource-badge badge-video">Video Lecture</span>
+                        <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" class="play-overlay" aria-label="Watch Video">
+                            <div class="play-btn-circle">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                            </div>
+                        </a>
+                        <img src="assets/thumb-math.png" alt="Physics Mechanics Video Thumbnail" class="video-thumb" style="filter: hue-rotate(180deg);">
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Classical Mechanics & Rotational Motion</h3>
+                        <p class="video-channel">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            NPTEL Core Physics
+                        </p>
+                        <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:auto; font-size: 0.85rem; padding: 0.5rem 1.25rem;">Watch on Portal</a>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card glass-card reveal reveal-delay-2 search-card" data-subject="Computer Science" data-title="Python Programming Basics Course" data-author="Open Course" data-id="video-3">
+                    <div class="video-thumbnail-container">
+                        <span class="resource-badge badge-video">Video Course</span>
+                        <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" class="play-overlay" aria-label="Watch Video">
+                            <div class="play-btn-circle">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                            </div>
+                        </a>
+                        <img src="assets/thumb-math.png" alt="CS Programming Video Thumbnail" class="video-thumb" style="filter: hue-rotate(280deg);">
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Python Programming Basics (Introductory Series)</h3>
+                        <p class="video-channel">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            SWAYAM Online Academy
+                        </p>
+                        <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:auto; font-size: 0.85rem; padding: 0.5rem 1.25rem;">Watch on Portal</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Why EduBridge Section ================= -->
+    <section id="about">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Our Vision</span>
+                <h2 class="section-title">Why Choose EduBridge?</h2>
+                <p class="section-subtitle">We build digital bridges to bypass financial barriers and deliver high-quality textbooks to every corner of society.</p>
+            </div>
+
+            <div class="why-grid">
+                <!-- Free -->
+                <div class="why-card glass-card reveal">
+                    <div class="why-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+                    </div>
+                    <h3>100% Free Resources</h3>
+                    <p>No hidden fees, no subscriptions. Everything indexed on EduBridge is open-license and free to use, saving thousands of rupees in book purchases.</p>
+                </div>
+
+                <!-- Legal -->
+                <div class="why-card glass-card reveal reveal-delay-1">
+                    <div class="why-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Fully Legal & Compliant</h3>
+                    <p>We respect IP laws. EduBridge holds zero copies of copyrighted materials and only maps hyperlinks to legitimate government portals and open educational directories.</p>
+                </div>
+
+                <!-- Easy to Use -->
+                <div class="why-card glass-card reveal reveal-delay-2">
+                    <div class="why-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9.09 9 1-1a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+                    </div>
+                    <h3>Extremely Easy to Use</h3>
+                    <p>Clean design, minimal setup, and instant live search. Filter by your targeted subject, board classes, or author names with a single click.</p>
+                </div>
+
+                <!-- Helpful for Rural Students -->
+                <div class="why-card glass-card reveal">
+                    <div class="why-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Empowering Rural Students</h3>
+                    <p>Specifically designed with optimized assets to perform fast on low-bandwidth internet connections, enabling equal education access for remote towns and villages.</p>
+                </div>
+
+                <!-- Mobile Friendly -->
+                <div class="why-card glass-card reveal reveal-delay-1">
+                    <div class="why-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                    </div>
+                    <h3>100% Mobile Responsive</h3>
+                    <p>Highly optimized responsive grid systems ensure seamless operation on low-cost smartphones, which are often the main gateway to learning for students.</p>
+                </div>
+
+                <!-- Clean Curation -->
+                <div class="why-card glass-card reveal reveal-delay-2">
+                    <div class="why-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Zero Ads or SPAM</h3>
+                    <p>No annoying pop-ups, no registration fields, and no distracting banners. Students can jump directly to resources to maximize their learning focus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Testimonials Section ================= -->
+    <section id="testimonials" class="bg-secondary">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Reviews</span>
+                <h2 class="section-title">What Our Students Say</h2>
+                <p class="section-subtitle">Real feedback from students across regions using EduBridge to achieve their academic goals.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card glass-card reveal">
+                    <p class="testimonial-quote">"Living in a remote village in Bihar, buying books for CBSE Class 12 exams was very expensive. EduBridge made it simple to download official textbooks and past board exam papers instantly on my phone."</p>
+                    <div class="testimonial-user">
+                        <div class="user-avatar">RK</div>
+                        <div class="user-info">
+                            <h4>Ramesh Kumar</h4>
+                            <span>Class 12 Student, Bihar</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card glass-card reveal reveal-delay-1">
+                    <p class="testimonial-quote">"EduBridge is a blessing for rural students. The website loads very fast on my simple mobile connection. Having study notes and video lecture links in one place saves me hours of research online."</p>
+                    <div class="testimonial-user">
+                        <div class="user-avatar">PS</div>
+                        <div class="user-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Aspirant, Rajasthan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card glass-card reveal reveal-delay-2">
+                    <p class="testimonial-quote">"I wanted to learn programming but couldn't afford expensive courses. Thanks to the Computer Science book section, I downloaded Think Python legally and built my first application this week!"</p>
+                    <div class="testimonial-user">
+                        <div class="user-avatar">AP</div>
+                        <div class="user-info">
+                            <h4>Amit Patel</h4>
+                            <span>B.Sc. CS Student, Gujarat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FAQ Section ================= -->
+    <section id="faq">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Questions</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Got questions? We have answers. If you need more details, reach out using our contact form.</p>
+            </div>
+
+            <div class="faq-wrapper reveal">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        Is every resource on EduBridge completely free?
+                        <svg class="faq-icon-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Yes! Every single directory link, book, and video lecture series indexed on EduBridge is legally free to read, download, or watch. We strictly curate open educational resources (OER) and official government textbooks.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        Can I download the books directly?
+                        <svg class="faq-icon-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            We link you directly to the official government databases (like NCERT portals or OpenStax catalogs) where you can legally download complete PDFs or view the books online. EduBridge does not host these files on its own servers to fully comply with copyright laws.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        Is registration or sign-up required?
+                        <svg class="faq-icon-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            No. There is no user registration or authentication. You can browse, search, download, and favorite resources instantly without giving any personal information or setting passwords.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        How does the favoriting system work?
+                        <svg class="faq-icon-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            When you click the heart icon on any card, it saves that resource's ID to your web browser's local storage. This means your favorited resources are remembered next time you visit the page, even if you close the tab. No accounts are needed!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Contact Section ================= -->
+    <section id="contact" class="bg-secondary">
+        <div class="container contact-grid">
+            <div class="contact-info reveal">
+                <span class="section-tag">Get in Touch</span>
+                <h3>We’d Love to Hear From You</h3>
+                <p>Have suggestions for free legal resources we should index? Want to collaborate or help promote EduBridge in rural regions? Send us a message!</p>
+                
+                <ul class="contact-details-list">
+                    <li class="contact-detail-item">
+                        <div class="contact-detail-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </div>
+                        <div class="contact-detail-text">
+                            <h4>Email Us</h4>
+                            <p>contact@edubridge.org</p>
+                        </div>
+                    </li>
+                    <li class="contact-detail-item">
+                        <div class="contact-detail-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-detail-text">
+                            <h4>Call Us</h4>
+                            <p>+91 1800-345-6789</p>
+                        </div>
+                    </li>
+                    <li class="contact-detail-item">
+                        <div class="contact-detail-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div class="contact-detail-text">
+                            <h4>HQ Location</h4>
+                            <p>EduBridge Foundation, CS Block, New Delhi, India</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="contact-form-card glass-card reveal reveal-delay-1">
+                <form id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="form-name" class="form-label">Full Name</label>
+                        <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email" class="form-label">Email Address</label>
+                        <input type="email" id="form-email" class="form-input" placeholder="name@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-subject" class="form-label">Subject</label>
+                        <input type="text" id="form-subject" class="form-input" placeholder="Resource Suggestion, Feedback, etc." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message" class="form-label">Message</label>
+                        <textarea id="form-message" class="form-input" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Footer ================= -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="#home" class="logo" style="margin-bottom:1rem;">
+                    EduBridge<span class="logo-dot"></span>
+                </a>
+                <p>EduBridge connects students with free, legally accessible, and open-license educational resources. We aim to break barriers and foster educational equity.</p>
+                <div class="social-links">
+                    <!-- Footer Social copy -->
+                    <a href="#" class="social-btn" aria-label="Twitter Footer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn Footer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home" class="footer-link">Home</a></li>
+                    <li><a href="#about" class="footer-link">About Us</a></li>
+                    <li><a href="#faq" class="footer-link">FAQs</a></li>
+                    <li><a href="#contact" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#books" class="footer-link">Textbooks</a></li>
+                    <li><a href="#notes" class="footer-link">Study Notes</a></li>
+                    <li><a href="#papers" class="footer-link">Board Papers</a></li>
+                    <li><a href="#videos" class="footer-link">Lectures</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Legal Info</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">Disclaimer</a></li>
+                    <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                    <li><a href="#" class="footer-link">Terms of Service</a></li>
+                    <li><a href="#" class="footer-link">OER Compliance</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 EduBridge Foundation. Built as a rural education support initiative. All rights reserved.</p>
+            <div class="footer-legal-links">
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Disclaimer</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= Back to top Button ================= -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
